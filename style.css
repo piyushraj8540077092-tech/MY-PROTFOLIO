@@ -1,0 +1,45 @@
+body{
+    margin:0;
+    padding:0;
+    background:#0f172a;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+header{
+    padding:100px 20px;
+}
+
+h1{
+    font-size:60px;
+    color:cyan;
+}
+
+p{
+    font-size:20px;
+}
+
+button{
+    padding:12px 25px;
+    background:cyan;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.about,
+.skills{
+    padding:50px 20px;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    margin:10px;
+    font-size:22px;
+}
